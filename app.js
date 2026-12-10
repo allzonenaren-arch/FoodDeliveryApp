@@ -16,7 +16,9 @@ const MENU=[
 {id:15,name:"Payasam",cat:"Desserts",price:80,veg:1,e:"🥣"},
 {id:16,name:"Filter Coffee",cat:"Drinks",price:40,veg:1,e:"☕"},
 {id:17,name:"Fresh Lime Soda",cat:"Drinks",price:50,veg:1,e:"🍋"},
-{id:18,name:"Rose Milk",cat:"Drinks",price:60,veg:1,e:"🥛"}];
+{id:18,name:"Rose Milk",cat:"Drinks",price:60,veg:1,e:"🥛"},
+{id:19,name:"Badam Milk",cat:"Drinks",price:100,veg:1,e:"🥛"}];
+
 const CATS=["All",...new Set(MENU.map(m=>m.cat))];
 const STEPS=["Order placed","Preparing your food","Out for delivery","Delivered"],AT=[0,10,25,45];
 const FREE_ABOVE=399,FEE=30,GST=0.05,CODE="WELCOME50",CODE_OFF=50,CODE_MIN=200;
