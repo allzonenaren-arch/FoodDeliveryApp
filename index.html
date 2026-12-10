@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Saapadu: Food Delivery</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍛</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top">
+  <span class="brand">Saapadu</span>
+  <div class="actions">
+    <button id="trackBtn" type="button" hidden>Track order</button>
+    <button id="cartBtn" type="button">Cart (0)</button>
+  </div>
+</header>
+<main>
+  <section class="intro">
+    <h1>Hot food, at your door in 30 minutes.</h1>
+    <div class="finder">
+      <label class="sr" for="q">Search the menu</label>
+      <input id="q" type="search" placeholder="Search biryani, dosa, parotta" autocomplete="off">
+      <label class="vegtoggle"><input type="checkbox" id="vegOnly"> Veg only</label>
+    </div>
+  </section>
+  <nav class="chips" id="chips" aria-label="Menu categories"></nav>
+  <div id="menu" class="grid"></div>
+</main>
+<div id="scrim" hidden></div>
+<aside id="panel" aria-label="Your order" inert>
+  <div class="panelhead"><h2 id="panelTitle" tabindex="-1">Your cart</h2><button id="closeBtn" type="button" aria-label="Close panel">✕</button></div>
+  <div id="view"></div>
+</aside>
+<script src="app.js"></script>
+</body>
+</html>
