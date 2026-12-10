@@ -17,7 +17,8 @@ const MENU=[
 {id:16,name:"Filter Coffee",cat:"Drinks",price:40,veg:1,e:"☕"},
 {id:17,name:"Fresh Lime Soda",cat:"Drinks",price:50,veg:1,e:"🍋"},
 {id:18,name:"Rose Milk",cat:"Drinks",price:60,veg:1,e:"🥛"},
-{id:19,name:"Badam Milk",cat:"Drinks",price:100,veg:1,e:"🥛"}];
+{id:19,name:"Badam Milk",cat:"Drinks",price:100,veg:1,e:"🥛"},
+{id:20,name:"Pista Kulfi",cat:"Desserts",price:50,veg:1,e:"🥣"}];
 
 const CATS=["All",...new Set(MENU.map(m=>m.cat))];
 const STEPS=["Order placed","Preparing your food","Out for delivery","Delivered"],AT=[0,10,25,45];
